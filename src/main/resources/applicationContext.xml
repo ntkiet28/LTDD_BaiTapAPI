@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- CÁCH 1: Khai báo Bean thủ công trong XML -->
+    <!-- Bean Company với các thuộc tính được inject qua setter -->
+    <bean id="companyXml" class="vn.iostar.baitapapi.bean.Company">
+        <property name="name" value="Tech Solutions Vietnam"/>
+        <property name="slogan" value="Innovation for Tomorrow"/>
+        <property name="logo" value="tech-solutions-logo.png"/>
+    </bean>
+    
+    <!-- Cách khai báo thứ 2: Sử dụng constructor -->
+    <bean id="companyXmlConstructor" class="vn.iostar.baitapapi.bean.Company">
+        <constructor-arg value="Digital Vietnam"/>
+        <constructor-arg value="Transform Your Business"/>
+        <constructor-arg value="digital-vietnam-logo.png"/>
+    </bean>
+
+</beans>
